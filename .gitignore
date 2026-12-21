@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.db
+*.db-*
+__pycache__/
+*.pyc
+node_modules/
+coverage/
+sessions.json
+report.json
