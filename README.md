@@ -7,7 +7,7 @@ A collection of small software development learning projects exploring Python, J
 | Project | Skills | Status |
 | --- | --- | --- |
 | [Study Sprint Tracker](study-sprint-tracker/) | Python, JSON, CLI | Implemented |
-| [API Health Monitor](api-health-monitor/) | HTTP, concurrency | Incomplete upload |
+| [API Health Monitor](api-health-monitor/) | HTTP, concurrency | Implemented |
 | [Expense Ledger CLI](expense-ledger/) | Python, SQLite, SQL | Implemented |
 | [Release Guard](release-guard/) | Node.js, validation, CI/CD concepts | Implemented |
 
