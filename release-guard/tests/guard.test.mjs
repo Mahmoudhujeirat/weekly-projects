@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { evaluate } from '../guard.mjs';
+const task = (id, required, status) => ({id, required, status});
+test('all required checks pass', () => assert.equal(evaluate([task('a',true,'passed')]).ready,true));
+test('pending required check blocks', () => assert.deepEqual(evaluate([task('a',true,'pending')]).blockers,['a']));
+test('failed required check blocks', () => assert.equal(evaluate([task('a',true,'failed')]).ready,false));
+test('optional failure warns without blocking', () => assert.deepEqual(evaluate([task('a',false,'failed')]),{ready:true,blockers:[],warnings:['a']}));
+test('duplicate IDs rejected', () => assert.throws(() => evaluate([task('a',true,'passed'),task('a',false,'passed')])));
+test('unknown status rejected', () => assert.throws(() => evaluate([task('a',true,'unknown')])));
+test('empty input rejected', () => assert.throws(() => evaluate([])));
+test('invalid required flag rejected', () => assert.throws(() => evaluate([task('a','true','passed')])));
