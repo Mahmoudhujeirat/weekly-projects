@@ -1,0 +1,5 @@
+[
+  {"id":"unit-tests","required":true,"status":"passed"},
+  {"id":"code-review","required":true,"status":"pending"},
+  {"id":"documentation","required":false,"status":"pending"}
+]
