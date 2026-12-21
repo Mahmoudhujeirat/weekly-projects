@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        project: [study-sprint-tracker, expense-ledger]
+        project: [study-sprint-tracker, expense-ledger, api-health-monitor]
     defaults:
       run:
         working-directory: ${{ matrix.project }}
